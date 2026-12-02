@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>僕が、AIに任せていること。｜森川満章</title>
+<meta name="description" content="相談も、講座も、発信も。小さな会社でも、ここまでAIに任せられます。僕がやるのは「話すこと」と「最後のOK」だけ。">
+<meta property="og:title" content="僕が、AIに任せていること。">
+<meta property="og:description" content="相談も、講座も、発信も。小さな会社でも、ここまでAIに任せられます。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://go.fulfull.jp/ai-makaseru/">
+<meta property="og:image" content="https://go.fulfull.jp/ai-makaseru/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Noto+Sans+JP:wght@500;700&display=swap">
+<style>
+/* 縦1列・白地にティールの帯。部門ごとのカード→1日の流れ→任せないこと */
+:root{ color-scheme:light;
+  --teal:#0E7C86; --deep:#0A5A62; --ink:#1C3236; --ink2:#4A6468; --soft:#EEF6F7; --line:#D5E4E6;
+  --gold:#A87A1F; --goldfill:#D9A441; --goldbg:#FBF4E3; --bg:#ffffff; --card:#ffffff;
+  --round:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
+  --body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;padding-top:env(safe-area-inset-top,0px);background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;font-weight:500;line-height:1.85}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px;display:flex;flex-direction:column;gap:40px}
+h1,h2,h3{font-family:var(--round);font-weight:800;text-wrap:balance;margin:0;line-height:1.45}
+p{margin:0}
+.hero{display:grid;grid-template-columns:1fr 150px;gap:16px;align-items:end;background:var(--soft);border-radius:20px;padding:28px 24px 0}
+.hero h1{font-size:clamp(28px,6.4vw,42px);color:var(--deep)}
+.hero h1 b{color:var(--gold)}
+.hero p{margin-top:12px;color:var(--ink2);padding-bottom:24px}
+.hero img{width:150px;align-self:end}
+.lead{display:flex;flex-direction:column;gap:6px}
+.sec{display:flex;flex-direction:column;gap:16px}
+.sec>h2{font-size:24px;color:var(--deep);display:flex;align-items:center;gap:10px}
+.sec>h2 .tag{font-family:var(--body);font-size:13.5px;font-weight:700;color:var(--gold);background:var(--goldbg);border-radius:99px;padding:2px 12px;letter-spacing:.04em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font-size:19px;color:var(--ink)}
+.card p{font-size:16.5px;color:var(--ink2);line-height:1.75}
+.card .when{font-size:14px;font-weight:700;color:var(--teal);font-variant-numeric:tabular-nums}
+.day{border-left:3px solid var(--teal);padding-left:16px;display:flex;flex-direction:column;gap:12px}
+.day div{display:grid;grid-template-columns:64px 1fr;gap:12px;min-width:0}
+.day time{font-family:var(--round);font-weight:800;color:var(--teal);font-variant-numeric:tabular-nums}
+.day span{font-size:16.5px}
+.mine{background:var(--goldbg);border-radius:18px;padding:24px 22px;display:grid;grid-template-columns:1fr 120px;gap:12px;align-items:center}
+.mine h2{font-size:22px;color:var(--gold)}
+.mine ul{margin:10px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.mine img{width:120px}
+.end{color:var(--ink2);font-size:16px;display:flex;flex-direction:column;gap:4px}
+@media (max-width:520px){
+  .hero{grid-template-columns:1fr;padding-bottom:0}
+  .hero img{width:120px;justify-self:end;margin-top:-8px}
+  .mine{grid-template-columns:1fr}
+  .mine img{width:96px;justify-self:end}
+}
+</style>
+</head><body>
+
+<div class="wrap">
+
+<header class="hero">
+  <div>
+    <h1>僕が、<b>AI</b>に<br>任せていること。</h1>
+    <p>相談も、講座も、発信も。<br>小さな会社でも、ここまで任せられます。<br>僕がやるのは「話すこと」と「最後のOK」だけ。</p>
+  </div>
+  <img src="mascot_invite.webp" alt="そろばんを持ったAIロボット" width="150" height="150">
+</header>
+
+<div class="lead">
+  <p>毎日動いているのは、事務所の机に置いた小さなパソコン1台です。</p>
+  <p>夜中も、僕が勉強会で話している間も、ずっと働いてくれています。</p>
+</div>
+
+<section class="sec">
+  <h2>発信<span class="tag">毎日</span></h2>
+  <div class="cards">
+    <div class="card"><span class="when">毎日 昼・夕</span><h3>Threadsの投稿とコメント返し</h3><p>投稿を書いて出し、届いたコメントにも1日3回返します。</p></div>
+    <div class="card"><span class="when">毎晩 20:00</span><h3>リールを作って3か所に出す</h3><p>僕が台本を読んで録音するだけ。<br>字幕・写真・BGMを合わせて、Instagram・TikTok・YouTubeに出します。</p></div>
+    <div class="card"><span class="when">放送のたび</span><h3>Voicyの放送をnoteの記事に</h3><p>話した内容を文字にして、見出しと図を付けた記事に整えます。</p></div>
+    <div class="card"><span class="when">週3本</span><h3>ホームページの記事</h3><p>fulfull.jp の記事を書いて、決まった日に公開します。<br>これまでに120本を超えました。</p></div>
+    <div class="card"><span class="when">回ごと</span><h3>YouTubeの長い動画の編集</h3><p>撮った動画の言い直しを切り、字幕・章・絵を入れて、サムネも3案作って比べます。</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>お客さま対応<span class="tag">見張り</span></h2>
+  <div class="cards">
+    <div class="card"><span class="when">いつでも</span><h3>LINEの最初の返事</h3><p>講座の窓口のLINEに、まずAIが答えます。<br>答えられないものは、僕に返事の案つきで回ってきます。</p></div>
+    <div class="card"><span class="when">勉強会の間</span><h3>本番中の問い合わせ</h3><p>「Zoomに入れない」「今日は出られない」に、決めた文面ですぐ返します。<br>日程の振り替えもします。</p></div>
+    <div class="card"><span class="when">1時間前</span><h3>個別相談のお知らせ</h3><p>相談の1時間前に、お客さまへLINEでお知らせが届きます。</p></div>
+    <div class="card"><span class="when">コメントが来たら</span><h3>Instagramの合言葉DM</h3><p>決まった言葉をコメントしてくれた人に、資料のリンクを送ります。</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>広告と事務<span class="tag">毎朝</span></h2>
+  <div class="cards">
+    <div class="card"><span class="when">毎朝 7:30</span><h3>広告チームの点検</h3><p>広告の数字を読み、申込みの数と比べて、決めることを1つにしぼって報告します。</p></div>
+    <div class="card"><span class="when">毎朝</span><h3>朝の作戦会議</h3><p>「おはよう」と言うと、今日やることが順番に並んで出てきます。</p></div>
+    <div class="card"><span class="when">もらった日</span><h3>名刺の整理とお礼</h3><p>名刺の写真から一覧表に入れて、お礼の文面まで作ります。</p></div>
+    <div class="card"><span class="when">会議のあと</span><h3>議事録と案内</h3><p>過去の形にそろえて議事録を作り、案内の文面も用意します。</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>たとえば、12月2日の1日</h2>
+  <div class="day">
+    <div><time>05:20</time><span>朝に録音したリール8本の照らし合わせと仕上げ。</span></div>
+    <div><time>13:00</time><span>広告の終了日を延ばして、止まっていた配信を再開。</span></div>
+    <div><time>17:40</time><span>YouTubeの長い動画を19時に公開するよう予約。</span></div>
+    <div><time>18:10</time><span>TikTokに8日分のリールを予約。</span></div>
+    <div><time>19:02</time><span>公開した動画のサムネ3案のテストを開始。</span></div>
+    <div><time>19:49</time><span>勉強会の直前に届いた欠席の連絡へ返事。</span></div>
+    <div><time>20:00</time><span>今日のリールがInstagramに出たのを確認。</span></div>
+  </div>
+</section>
+
+<section class="mine">
+  <div>
+    <h2>任せないことも、決めています。</h2>
+    <ul>
+      <li>録音や本番で、自分の声で話すこと</li>
+      <li>送る・公開する・お金を使う、最後のOK</li>
+      <li>パスワードを入れること</li>
+    </ul>
+  </div>
+  <img src="mascot_point.webp" alt="指さすAIロボット" width="120" height="120">
+</section>
+
+<div class="end">
+  <p>fulfull株式会社　森川満章</p>
+</div>
+
+</div>
+</body></html>
