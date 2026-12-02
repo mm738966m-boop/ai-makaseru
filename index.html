@@ -1,135 +1,160 @@
 <!doctype html>
-<html lang="ja"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>僕が、AIに任せていること。｜森川満章</title>
-<meta name="description" content="相談も、講座も、発信も。小さな会社でも、ここまでAIに任せられます。僕がやるのは「話すこと」と「最後のOK」だけ。">
+<html lang="ja" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="light only">
+<title>fulfullで、AIに任せていること</title>
+<meta name="description" content="fulfull株式会社で、いま毎日動いている50本以上のAIの仕組み。完全自動のもの、一言で動くもの、1日の運行表まで。">
 <meta property="og:title" content="僕が、AIに任せていること。">
-<meta property="og:description" content="相談も、講座も、発信も。小さな会社でも、ここまでAIに任せられます。">
+<meta property="og:description" content="50本以上の仕組みが、毎日動いています。完全自動・一言で自動・1日の運行表。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://go.fulfull.jp/ai-makaseru/">
 <meta property="og:image" content="https://go.fulfull.jp/ai-makaseru/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Noto+Sans+JP:wght@500;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-/* 縦1列・白地にティールの帯。部門ごとのカード→1日の流れ→任せないこと */
-:root{ color-scheme:light;
-  --teal:#0E7C86; --deep:#0A5A62; --ink:#1C3236; --ink2:#4A6468; --soft:#EEF6F7; --line:#D5E4E6;
-  --gold:#A87A1F; --goldfill:#D9A441; --goldbg:#FBF4E3; --bg:#ffffff; --card:#ffffff;
-  --round:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;
-  --body:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
-}
+:root{--teal:#0E7C86;--teal-d:#0A5F67;--teal-s:#E4F3F4;--gold:#C9A23A;--gold-d:#8A6A14;--gold-s:#FBF4DF;--ink:#1E2A2B;--sub:#4A5A5B;--line:#D5E7E8;--bg:#FBFBF8}
 *{box-sizing:border-box}
-body{margin:0;padding-top:env(safe-area-inset-top,0px);background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;font-weight:500;line-height:1.85}
-.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px;display:flex;flex-direction:column;gap:40px}
-h1,h2,h3{font-family:var(--round);font-weight:800;text-wrap:balance;margin:0;line-height:1.45}
-p{margin:0}
-.hero{display:grid;grid-template-columns:1fr 150px;gap:16px;align-items:end;background:var(--soft);border-radius:20px;padding:28px 24px 0}
-.hero h1{font-size:clamp(28px,6.4vw,42px);color:var(--deep)}
-.hero h1 b{color:var(--gold)}
-.hero p{margin-top:12px;color:var(--ink2);padding-bottom:24px}
-.hero img{width:150px;align-self:end}
-.lead{display:flex;flex-direction:column;gap:6px}
-.sec{display:flex;flex-direction:column;gap:16px}
-.sec>h2{font-size:24px;color:var(--deep);display:flex;align-items:center;gap:10px}
-.sec>h2 .tag{font-family:var(--body);font-size:13.5px;font-weight:700;color:var(--gold);background:var(--goldbg);border-radius:99px;padding:2px 12px;letter-spacing:.04em}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
-.card h3{font-size:19px;color:var(--ink)}
-.card p{font-size:16.5px;color:var(--ink2);line-height:1.75}
-.card .when{font-size:14px;font-weight:700;color:var(--teal);font-variant-numeric:tabular-nums}
-.day{border-left:3px solid var(--teal);padding-left:16px;display:flex;flex-direction:column;gap:12px}
-.day div{display:grid;grid-template-columns:64px 1fr;gap:12px;min-width:0}
-.day time{font-family:var(--round);font-weight:800;color:var(--teal);font-variant-numeric:tabular-nums}
-.day span{font-size:16.5px}
-.mine{background:var(--goldbg);border-radius:18px;padding:24px 22px;display:grid;grid-template-columns:1fr 120px;gap:12px;align-items:center}
-.mine h2{font-size:22px;color:var(--gold)}
-.mine ul{margin:10px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
-.mine img{width:120px}
-.end{color:var(--ink2);font-size:16px;display:flex;flex-direction:column;gap:4px}
-@media (max-width:520px){
-  .hero{grid-template-columns:1fr;padding-bottom:0}
-  .hero img{width:120px;justify-self:end;margin-top:-8px}
-  .mine{grid-template-columns:1fr}
-  .mine img{width:96px;justify-self:end}
-}
-</style>
-</head><body>
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;font-size:18px;line-height:1.6;font-weight:500}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px 64px}
+header{background:linear-gradient(135deg,#0E7C86,#13959F);color:#fff;border-radius:0 0 28px 28px;padding:22px 28px 20px;margin:0 -16px 8px;position:relative;overflow:hidden}
+header .in{position:relative;padding-right:130px;display:flex;flex-wrap:wrap;gap:8px 40px;align-items:flex-end}
+header img{position:absolute;right:0;bottom:-24px;width:112px}
+.e{font-size:15px;letter-spacing:.12em;color:#FBE7A6;font-weight:700}
+h1{font-size:34px;line-height:1.35;margin:4px 0 0;font-weight:900}
+.stat{background:rgba(255,255,255,.14);border-radius:16px;padding:8px 20px;font-size:17px;font-weight:700;line-height:1.5}
+.stat b{font-size:38px;font-weight:900;color:#FBE7A6;margin-right:4px}
+.stat small{display:block;font-size:14px;font-weight:500}
+.sec{margin-top:26px}
+.sh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;border-radius:18px;padding:12px 22px;color:#fff}
+.a .sh{background:linear-gradient(135deg,#0A5F67,#0E7C86)}
+.b .sh{background:linear-gradient(135deg,#B58E26,#D9B550);color:#2E2303}
+.sh .k{font-size:14px;font-weight:900;letter-spacing:.14em}
+.sh h2{margin:0;font-size:30px;font-weight:900;line-height:1.3}
+.sh p{margin:0;font-size:18px;font-weight:700;flex:1;min-width:240px}
+.me{background:#fff;border-radius:999px;padding:3px 18px;font-size:17px;font-weight:900}
+.a .me{color:var(--teal-d)}.b .me{color:var(--gold-d)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 14px 12px;display:flex;flex-direction:column}
+.a .card{border-color:#BFE0E3}.b .card{border-color:#EAD9A6}
+.flow{display:grid;grid-template-columns:1fr 18px 1fr 18px 1fr;align-items:center;gap:4px;border-radius:14px;padding:12px 8px}
+.a .flow{background:var(--teal-s)}.b .flow{background:var(--gold-s)}
+.t{aspect-ratio:1/1;background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:38px;line-height:1;box-shadow:0 3px 8px rgba(14,124,134,.12);position:relative}
+.t.say{font-size:15px;font-weight:900;color:var(--gold-d);padding:4px;text-align:center;line-height:1.35;border-radius:16px 16px 16px 4px}
+.t.ai{background:linear-gradient(135deg,#0E7C86,#13959F)}
+.t.ai img{width:82%;height:82%;object-fit:contain}
+.b .t.ai{background:linear-gradient(135deg,#B58E26,#D9B550)}
+.ar{font-size:18px;font-weight:900;text-align:center}
+.a .ar{color:var(--teal)}.b .ar{color:var(--gold-d)}
+.card h3{margin:10px 0 2px;font-size:19px;font-weight:900;line-height:1.45}
+.card p{margin:0 0 8px;font-size:15px;font-weight:500;color:var(--sub);line-height:1.55}
+.chip{margin-top:auto;align-self:flex-start;font-size:14px;font-weight:900;border-radius:999px;padding:2px 14px}
+.a .chip{background:var(--teal);color:#fff}.b .chip{background:var(--gold);color:#2E2303}
+.cnt{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:16px}
+.cnt div{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 6px 8px;text-align:center}
+.cnt span{display:block;font-size:30px;line-height:1.2}
+.cnt b{display:block;font-size:30px;font-weight:900;color:var(--teal-d);line-height:1.2}
+.cnt b small{font-size:15px;font-weight:700;margin-left:1px}
+.cnt i{display:block;font-style:normal;font-size:15px;font-weight:900;line-height:1.4}
+.cnote{font-size:15px;font-weight:700;color:var(--sub);margin:8px 2px 0}
+.c .sh{background:linear-gradient(135deg,#1B3A4B,#24566B)}
+.c .me{color:#1B3A4B}
+.tt{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.tt div{display:grid;grid-template-columns:62px 34px 1fr;align-items:center;gap:6px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:7px 10px;font-size:16px;font-weight:700;line-height:1.4}
+.tt div.n{background:#EEF3F8;border-color:#C9D6E4}
+.tt time{font-size:17px;font-weight:900;color:var(--teal-d);font-variant-numeric:tabular-nums}
+.tt div.n time{color:#1B3A4B}
+.tt span{font-size:24px;text-align:center;line-height:1}
+.tt em{font-style:normal;display:block;font-size:14px;font-weight:700;color:var(--sub)}
+.sh2{margin:18px 0 0;font-size:20px;font-weight:900;color:#1B3A4B;padding-left:12px;border-left:7px solid var(--gold)}
+#ww div{grid-template-columns:120px 34px 1fr}
+@media (max-width:1080px){.cnt{grid-template-columns:repeat(4,1fr)}.tt{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.tt{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.tt{grid-template-columns:1fr}.cnt{grid-template-columns:repeat(2,1fr)}}
+.foot{margin-top:24px;background:var(--teal-s);border-radius:18px;padding:16px 22px;font-size:22px;font-weight:900;color:var(--teal-d);line-height:1.6;text-align:center}
+.note{font-size:14px;color:var(--sub);margin-top:12px;line-height:1.7}
+@media (max-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}h1{font-size:26px}header .in{padding-right:0}header img{display:none}.t{font-size:28px}}
+@media (max-width:460px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header><div class="in">
+  <div><div class="e">fulfull株式会社　いま動いている仕組み</div>
+  <h1>僕が、AIに任せていること。</h1></div>
+  <div class="stat"><b>50本以上</b>の仕組みが、毎日動いています<small>2026年11月27日に、動いている仕組みを数えました</small></div>
+  <img src="mascot_point.webp" alt="">
+</div></header>
 
-<div class="wrap">
+<div class="cnt" id="cnt"></div>
+<p class="cnote">分野ごとの本数です。合わせて56本（2026年11月27日に数えました）。下に、代表的なものを絵で、そのあとに1日の運行表を載せています。</p>
 
-<header class="hero">
-  <div>
-    <h1>僕が、<b>AI</b>に<br>任せていること。</h1>
-    <p>相談も、講座も、発信も。<br>小さな会社でも、ここまで任せられます。<br>僕がやるのは「話すこと」と「最後のOK」だけ。</p>
-  </div>
-  <img src="mascot_invite.webp" alt="そろばんを持ったAIロボット" width="150" height="150">
-</header>
+<section class="sec a">
+  <div class="sh"><div><div class="k">FULL AUTO</div><h2>完全自動</h2></div><p>決まった時刻に、AIが最後までやる。</p><span class="me">僕の手間：ゼロ</span></div>
+  <div class="grid" id="ga"></div>
+</section>
 
-<div class="lead">
-  <p>毎日動いているのは、事務所の机に置いた小さなパソコン1台です。</p>
-  <p>夜中も、僕が勉強会で話している間も、ずっと働いてくれています。</p>
+<section class="sec b">
+  <div class="sh"><div><div class="k">ONE WORD</div><h2>一言で、自動</h2></div><p>僕が一言たのむと、そろう。</p><span class="me">僕の手間：たのむ・確かめる</span></div>
+  <div class="grid" id="gb"></div>
+</section>
+
+<section class="sec c">
+  <div class="sh"><div><div class="k">TIMETABLE</div><h2>1日の運行表</h2></div><p>僕が寝ている間も、決まった時刻に動いています。</p><span class="me">時刻で動くもの 33本</span></div>
+  <div class="tt" id="tt"></div>
+  <div class="sh2">時刻ではなく、ずっと見張っているもの</div>
+  <div class="tt" id="ww"></div>
+</section>
+
+<div class="foot">この中から、あなたの仕事に合うものを、一緒に作ります。</div>
+<p class="note">fulfullで実際に動かしている仕組みの一覧です。お客さまへの説明・最終判断・契約の手続きは、人が行います。同じ成果を約束するものではありません。</p>
 </div>
-
-<section class="sec">
-  <h2>発信<span class="tag">毎日</span></h2>
-  <div class="cards">
-    <div class="card"><span class="when">毎日 昼・夕</span><h3>Threadsの投稿とコメント返し</h3><p>投稿を書いて出し、届いたコメントにも1日3回返します。</p></div>
-    <div class="card"><span class="when">毎晩 20:00</span><h3>リールを作って3か所に出す</h3><p>僕が台本を読んで録音するだけ。<br>字幕・写真・BGMを合わせて、Instagram・TikTok・YouTubeに出します。</p></div>
-    <div class="card"><span class="when">放送のたび</span><h3>Voicyの放送をnoteの記事に</h3><p>話した内容を文字にして、見出しと図を付けた記事に整えます。</p></div>
-    <div class="card"><span class="when">週3本</span><h3>ホームページの記事</h3><p>fulfull.jp の記事を書いて、決まった日に公開します。<br>これまでに120本を超えました。</p></div>
-    <div class="card"><span class="when">回ごと</span><h3>YouTubeの長い動画の編集</h3><p>撮った動画の言い直しを切り、字幕・章・絵を入れて、サムネも3案作って比べます。</p></div>
-  </div>
-</section>
-
-<section class="sec">
-  <h2>お客さま対応<span class="tag">見張り</span></h2>
-  <div class="cards">
-    <div class="card"><span class="when">いつでも</span><h3>LINEの最初の返事</h3><p>講座の窓口のLINEに、まずAIが答えます。<br>答えられないものは、僕に返事の案つきで回ってきます。</p></div>
-    <div class="card"><span class="when">勉強会の間</span><h3>本番中の問い合わせ</h3><p>「Zoomに入れない」「今日は出られない」に、決めた文面ですぐ返します。<br>日程の振り替えもします。</p></div>
-    <div class="card"><span class="when">1時間前</span><h3>個別相談のお知らせ</h3><p>相談の1時間前に、お客さまへLINEでお知らせが届きます。</p></div>
-    <div class="card"><span class="when">コメントが来たら</span><h3>Instagramの合言葉DM</h3><p>決まった言葉をコメントしてくれた人に、資料のリンクを送ります。</p></div>
-  </div>
-</section>
-
-<section class="sec">
-  <h2>広告と事務<span class="tag">毎朝</span></h2>
-  <div class="cards">
-    <div class="card"><span class="when">毎朝 7:30</span><h3>広告チームの点検</h3><p>広告の数字を読み、申込みの数と比べて、決めることを1つにしぼって報告します。</p></div>
-    <div class="card"><span class="when">毎朝</span><h3>朝の作戦会議</h3><p>「おはよう」と言うと、今日やることが順番に並んで出てきます。</p></div>
-    <div class="card"><span class="when">もらった日</span><h3>名刺の整理とお礼</h3><p>名刺の写真から一覧表に入れて、お礼の文面まで作ります。</p></div>
-    <div class="card"><span class="when">会議のあと</span><h3>議事録と案内</h3><p>過去の形にそろえて議事録を作り、案内の文面も用意します。</p></div>
-  </div>
-</section>
-
-<section class="sec">
-  <h2>たとえば、12月2日の1日</h2>
-  <div class="day">
-    <div><time>05:20</time><span>朝に録音したリール8本の照らし合わせと仕上げ。</span></div>
-    <div><time>13:00</time><span>広告の終了日を延ばして、止まっていた配信を再開。</span></div>
-    <div><time>17:40</time><span>YouTubeの長い動画を19時に公開するよう予約。</span></div>
-    <div><time>18:10</time><span>TikTokに8日分のリールを予約。</span></div>
-    <div><time>19:02</time><span>公開した動画のサムネ3案のテストを開始。</span></div>
-    <div><time>19:49</time><span>勉強会の直前に届いた欠席の連絡へ返事。</span></div>
-    <div><time>20:00</time><span>今日のリールがInstagramに出たのを確認。</span></div>
-  </div>
-</section>
-
-<section class="mine">
-  <div>
-    <h2>任せないことも、決めています。</h2>
-    <ul>
-      <li>録音や本番で、自分の声で話すこと</li>
-      <li>送る・公開する・お金を使う、最後のOK</li>
-      <li>パスワードを入れること</li>
-    </ul>
-  </div>
-  <img src="mascot_point.webp" alt="指さすAIロボット" width="120" height="120">
-</section>
-
-<div class="end">
-  <p>fulfull株式会社　森川満章</p>
-</div>
-
-</div>
+<script>
+// [入口の絵, 出口の絵, 題名, 一言の説明, いつ]　入口が「」で始まるときは、ふきだしになる
+var A=[
+ ['⏰','📱','Threadsの投稿','題材選びから、投稿まで','毎日 朝・昼・夕'],
+ ['💬','↩️','コメントとDMへの返信','合言葉をくれた方に、すぐ返す','1日3回'],
+ ['📈','🎬','リール動画づくり','伸びた投稿を動画にして、3つのSNSへ','週4回'],
+ ['🎙️','📝','音声を、記事にする','話した放送が、そのままnoteの記事に','週4回'],
+ ['🔍','📰','ホームページの記事','企画・執筆・公開まで','週2本'],
+ ['📊','🚦','数字の点検','SNSと広告。赤い所だけLINEで知らせる','毎朝'],
+ ['✅','💌','診断の結果を届ける','1分診断の結果カードが、LINEに届く','届いたらすぐ'],
+ ['📅','✉️','予約のご案内','確認・Zoomの入口・前日のお知らせ','予約のたび'],
+ ['📩','🙋','窓口LINEの最初の返事','まずAIが答える。難しいものは僕へ','届いたらすぐ'],
+ ['🎥','🗄️','面談の録画の保管','限定公開にして、共有の棚へしまう','毎晩'],
+ ['📥','🧹','受信箱の整理','いらないメールを片づける','1時間ごと']
+];
+var B=[
+ ['「取り込んで」','📋','面談のあとの記録','文字起こし・議事録・顧客台帳・お渡しページ','面談後2分'],
+ ['📝','📑','提案書の下書き','面談の記録から、たたき台が出る','確かめて直す'],
+ ['📸','🗺️','保険証券の整理','写真を渡すと、重なりと空白、見直しの案','確かめて直す'],
+ ['「おはよう」','☑️','今日やること','止まっていることが、順番に並ぶ','朝5分'],
+ ['「請求書を作って」','🧾','請求書','宛先と金額を言うと、1枚できる','確かめて送る'],
+ ['💡','🎤','音声配信の台本','テーマを一言。話す台本ができる','読んで話す'],
+ ['📄','🖼️','図解・画像づくり','文章を渡すと、1枚の図になる','確かめて使う'],
+ ['❓','✍️','難しい問い合わせの返事','AIが返事の案を作る。送るのは僕','確かめて送る'],
+ ['📊','👍','広告の見直し','AIが案を1つに絞る。決めるのは僕','「はい」と言う']
+];
+function draw(id,arr){var g=document.getElementById(id);arr.forEach(function(x){
+  var say=x[0].charAt(0)==='「';
+  var c=document.createElement('div');c.className='card';
+  c.innerHTML='<div class="flow"><div class="t'+(say?' say':'')+'">'+x[0]+'</div><div class="ar">▶</div><div class="t ai"><img src="mascot_point.webp" alt="AI"></div><div class="ar">▶</div><div class="t">'+x[1]+'</div></div><h3>'+x[2]+'</h3><p>'+x[3]+'</p><span class="chip">'+x[4]+'</span>';
+  g.appendChild(c)})}
+draw('ga',A);draw('gb',B);
+// 分野ごとの本数（自動化マップ 2026-11-27）
+var C=[['📣','発信・SNS',10],['💻','HP制作の案内',10],['🚀','クラファン相談室',9],['🗂️','事務・管理',9],['🔍','ホームページの記事',7],['🤖','秘書',6],['🙋','お客さま対応',4],['📊','広告',1]];
+var cn=document.getElementById('cnt');C.forEach(function(x){var d=document.createElement('div');d.innerHTML='<span>'+x[0]+'</span><b>'+x[2]+'<small>本</small></b><i>'+x[1]+'</i>';cn.appendChild(d)});
+// 1日の運行表 [時刻, 絵, やること, 分野]
+var T=[
+ ['3:13','🔍','ホームページの見回り','記事'],['3:40','🎥','面談の録画を保管','お客さま対応'],['4:20','🚀','今日書く記事を決める','クラファン'],['5:37','✍️','新しい記事を書く','記事・月木'],
+ ['5:40','✍️','記事を書く','クラファン'],['6:30','🔎','Googleに載ったか確認','記事'],['6:30','✉️','案内メールの下書き','HP制作・平日'],['6:50','🚦','全SNSの朝の点検','SNS'],
+ ['7:00','🐦','Xの朝の投稿','SNS'],['7:07','📰','記事を公開','記事・月水金'],['7:10','💻','HP制作チームの朝の点検','HP制作'],['7:10','📰','記事を公開','クラファン'],
+ ['7:20','📊','広告チームの朝の点検','広告'],['7:30','📱','Threadsの朝の投稿','SNS'],['7:30','🎙️','録音台本のお知らせ','SNS・火金'],['7:30','☀️','朝便りを作る','秘書'],
+ ['7:40','💬','合言葉DMに返信','SNS・1日3回'],['8:00','📚','本の合言葉に返信','SNS・1日3回'],['8:00','🙏','Googleに登録をお願い','記事・月水金'],['8:30','🧲','見込み客を探す・図解','クラファン'],
+ ['9:00','↩️','コメントに返信','SNS・1日3回'],['9:15','👍','noteで合う記事にスキ','SNS・毎時'],['9:45','🗨️','勉強会のコメント','SNS・1日2回'],['10:05','📮','案内メールを送る','HP制作・平日'],
+ ['12:00','📇','送り先リストを増やす','HP制作・1日3回'],['12:10','📱','Threadsの昼の投稿','SNS'],['12:10','📣','記事を広める','クラファン・1日2回'],['17:00','🎬','リール動画を作る','SNS・週4回'],
+ ['17:10','📱','Threadsの夕方の投稿','SNS'],['19:50','📝','音声の放送をnote記事に','SNS・週4回'],['20:00','🚀','リールを3つのSNSへ','SNS・週4回'],['20:30','🎙️','録音台本のお知らせ（夜）','SNS・火金'],
+ ['22:50','🌙','その日のまとめをLINEで','HP制作']
+];
+var tt=document.getElementById('tt');T.forEach(function(x){var h=parseInt(x[0],10);var d=document.createElement('div');if(h<7)d.className='n';d.innerHTML='<time>'+x[0]+'</time><span>'+x[1]+'</span><b style="font-weight:700">'+x[2]+'<em>'+x[3]+'</em></b>';tt.appendChild(d)});
+var W=[['届いたらすぐ','🙋','窓口LINEの最初の返事','お客さま対応'],['届いたらすぐ','💌','LINEとメールの自動配信','お客さま対応'],['10分ごと','📩','問い合わせが来ていないか見る','クラファン'],['15分ごと','🔔','勉強会の講師へお知らせ','お客さま対応'],['1時間ごと','🧹','メールの受信箱の整理','事務'],['3時間ごと','📬','メールの返信を見る','HP制作'],['ずっと','📱','ThreadsとInstagramの常駐係','SNS'],['ずっと','🤖','AI秘書・声の秘書','秘書']];
+var ww=document.getElementById('ww');W.forEach(function(x){var d=document.createElement('div');d.innerHTML='<time>'+x[0]+'</time><span>'+x[1]+'</span><b style="font-weight:700">'+x[2]+'<em>'+x[3]+'</em></b>';ww.appendChild(d)});
+</script>
 </body></html>
